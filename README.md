@@ -6,6 +6,8 @@
   </picture>
 </p>
 
+<p align="center"><strong>Accepted to ICLR 2027</strong></p>
+
 <p align="center">
   <a href="https://mcg-nju.github.io/TimeLens2">
     <img alt="TimeLens2 Homepage" src="https://img.shields.io/badge/TL2-Homepage-555555?labelColor=c96343&amp;color=555555" height="32"/>
